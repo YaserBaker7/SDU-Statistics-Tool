@@ -1,0 +1,25 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.smoke_result.txt
+
+# PyInstaller / Inno Setup outputs
+build/
+dist/
+dist_exe/
+Output/
+*.spec
+
+# Frontend dependencies (frontend/dist is excluded from source builds — run npm run build)
+frontend/node_modules/
+
+# Runtime WebView2 cache
+.webview_data/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.log
