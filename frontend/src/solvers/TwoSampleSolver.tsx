@@ -97,11 +97,11 @@ export function TwoSampleSolver({ precision }: { precision: PrecisionMode }) {
     <div className="grid gap-6 lg:grid-cols-12">
       <div className="lg:col-span-5 space-y-4">
         <SectionCard
-          title="Two-Sample Hypothesis Tests (L7)"
+          title="Two-Sample Hypothesis Tests"
           subtitle="Matches Excel Data Analysis ToolPak (including rounded integer Welch df)"
           right={
             <button type="button" onClick={loadExample} className="rounded-lg border border-indigo-200 bg-indigo-50 px-2.5 py-1 text-xs font-semibold text-indigo-700">
-              Load L7 Example
+              Load Example
             </button>
           }
         >

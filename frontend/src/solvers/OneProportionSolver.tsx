@@ -81,7 +81,7 @@ export function OneProportionSolver({ precision }: { precision: PrecisionMode })
     <div className="space-y-4">
       <div className="inline-flex rounded-xl border border-slate-200 bg-white p-1 text-xs font-semibold">
         <button type="button" onClick={() => { setTab('main'); setErr(null); }} className={`rounded-lg px-3 py-1.5 ${tab === 'main' ? 'bg-indigo-600 text-white' : 'text-slate-600'}`}>
-          One-Proportion Z-Test &amp; CI (L11)
+          One-Proportion Z-Test &amp; CI
         </button>
         <button type="button" onClick={() => { setTab('reverse'); setErr(null); }} className={`rounded-lg px-3 py-1.5 ${tab === 'reverse' ? 'bg-indigo-600 text-white' : 'text-slate-600'}`}>
           Reverse Solvers (Missing CL / Missing n / Z Lookup)

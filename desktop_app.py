@@ -33,7 +33,7 @@ import webview  # noqa: E402
 from backend.main import app as fastapi_app  # noqa: E402
 
 
-APP_TITLE = "SDU Statistics & Data Analysis Exam Tool"
+APP_TITLE = "Statistics & Data Analysis Tool"
 ICON_PATH = APP_DIR / "assets" / "app_icon.ico"
 if IS_FROZEN:
     _local_app_data = Path(os.environ.get("LOCALAPPDATA", str(Path.home())))

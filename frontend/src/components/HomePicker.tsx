@@ -23,17 +23,17 @@ export function HomePicker({ onSelect }: { onSelect: (id: SolverId) => void }) {
   const [samples, setSamples] = useState<'one' | 'two_indep' | 'two_paired' | 'three_plus' | null>(null);
 
   const recommend = (): { id: SolverId; title: string; reason: string } | null => {
-    if (goal === 'prob') return { id: 'bayes', title: 'Probability / Bayes / Distributions', reason: 'Use Probability & Sets (L2–3), Bayes (L3), Discrete (L4), or Continuous (L5).' };
-    if (goal === 'rel') return { id: 'simple-reg', title: 'Simple or Multiple Regression (L9–10)', reason: 'Use Simple Regression for 1 predictor X → Y, or Multiple Regression for ≥2 predictors or categorical dummies.' };
+    if (goal === 'prob') return { id: 'bayes', title: 'Probability / Bayes / Distributions', reason: 'Use Probability & Sets, Bayes, Discrete, or Continuous Distributions.' };
+    if (goal === 'rel') return { id: 'simple-reg', title: 'Simple or Multiple Regression', reason: 'Use Simple Regression for 1 predictor X → Y, or Multiple Regression for ≥2 predictors or categorical dummies.' };
     if (goal === 'prop') {
-      if (samples === 'one') return { id: 'one-prop', title: 'One Proportion (L11)', reason: 'Z-test against p₀, CI for p, or reverse solve for n / confidence level.' };
-      return { id: 'two-prop', title: 'Two Proportions (L12)', reason: 'Pooled Z-test comparing p₁ vs p₂ across two independent samples.' };
+      if (samples === 'one') return { id: 'one-prop', title: 'One Proportion', reason: 'Z-test against p₀, CI for p, or reverse solve for n / confidence level.' };
+      return { id: 'two-prop', title: 'Two Proportions', reason: 'Pooled Z-test comparing p₁ vs p₂ across two independent samples.' };
     }
     if (goal === 'mean') {
-      if (samples === 'one') return { id: 'one-sample', title: 'One-Sample t-Test & CI (L6)', reason: 'Compare 1 sample mean against μ₀ or compute 90/95/99% confidence intervals.' };
-      if (samples === 'two_indep') return { id: 'two-sample', title: 'Two-Sample Welch t-Test (L7)', reason: 'Compare 2 unrelated groups (Welch unequal-variance t-test with Excel rounded df).' };
-      if (samples === 'two_paired') return { id: 'two-sample', title: 'Paired Two-Sample t-Test (L7)', reason: 'Compare 2 measurements on the same subjects/pairs (before vs after).' };
-      if (samples === 'three_plus') return { id: 'anova', title: 'One-Way ANOVA + Bonferroni Post-Hoc (L8)', reason: 'Compare ≥3 independent group means, then run Bonferroni pairwise Welch t-tests if significant.' };
+      if (samples === 'one') return { id: 'one-sample', title: 'One-Sample t-Test & CI', reason: 'Compare 1 sample mean against μ₀ or compute 90/95/99% confidence intervals.' };
+      if (samples === 'two_indep') return { id: 'two-sample', title: 'Two-Sample Welch t-Test', reason: 'Compare 2 unrelated groups (Welch unequal-variance t-test with Excel rounded df).' };
+      if (samples === 'two_paired') return { id: 'two-sample', title: 'Paired Two-Sample t-Test', reason: 'Compare 2 measurements on the same subjects/pairs (before vs after).' };
+      if (samples === 'three_plus') return { id: 'anova', title: 'One-Way ANOVA + Bonferroni Post-Hoc', reason: 'Compare ≥3 independent group means, then run Bonferroni pairwise Welch t-tests if significant.' };
     }
     return null;
   };
@@ -145,7 +145,7 @@ export function HomePicker({ onSelect }: { onSelect: (id: SolverId) => void }) {
 
       {/* All Solvers Grid */}
       <div>
-        <h2 className="mb-3 text-sm font-bold text-slate-800">All Exam Tools (Lectures 1–12)</h2>
+        <h2 className="mb-3 text-sm font-bold text-slate-800">All Statistics Tools</h2>
         <div className="grid gap-3.5 sm:grid-cols-2 lg:grid-cols-3">
           {NAV_ITEMS.filter((n) => n.id !== 'home').map((item) => {
             const Icon = item.icon;
@@ -160,9 +160,6 @@ export function HomePicker({ onSelect }: { onSelect: (id: SolverId) => void }) {
                   <div className="flex items-center justify-between gap-2">
                     <span className="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-indigo-50 text-indigo-600 group-hover:bg-indigo-600 group-hover:text-white transition">
                       <Icon className="h-4 w-4" />
-                    </span>
-                    <span className="rounded-full bg-slate-100 px-2 py-0.5 text-[11px] font-semibold text-slate-600">
-                      {item.lecture}
                     </span>
                   </div>
                   <div className="mt-3 text-sm font-bold text-slate-900">{item.label}</div>

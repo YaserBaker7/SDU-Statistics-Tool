@@ -64,11 +64,11 @@ export function OneSampleSolver({ precision }: { precision: PrecisionMode }) {
     <div className="grid gap-6 lg:grid-cols-12">
       <div className="lg:col-span-5 space-y-4">
         <SectionCard
-          title="One-Sample Hypothesis Test & CI (L6)"
+          title="One-Sample Hypothesis Test & CI"
           subtitle="Native One-Sample t-test without Excel's dummy-column workaround"
           right={
             <button type="button" onClick={loadExample} className="rounded-lg border border-indigo-200 bg-indigo-50 px-2.5 py-1 text-xs font-semibold text-indigo-700">
-              Load L6 Example
+              Load Example
             </button>
           }
         >

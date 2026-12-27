@@ -128,7 +128,7 @@ export function ProbabilitySolver({ precision }: { precision: PrecisionMode }) {
                   }}
                   className="rounded-lg border border-indigo-200 bg-indigo-50 px-2.5 py-1 text-xs font-semibold text-indigo-700"
                 >
-                  Load L3 Example
+                  Load Example
                 </button>
               }
             >
@@ -234,7 +234,7 @@ export function ProbabilitySolver({ precision }: { precision: PrecisionMode }) {
         <div className="grid gap-6 lg:grid-cols-12">
           <div className="lg:col-span-6">
             <SectionCard
-              title="Set Expression Equivalence Checker (L2 & L3 Set 3)"
+              title="Set Expression Equivalence Checker"
               subtitle="Supports A, B, C, ∩ (&), ∪ (|), ' (or ~), Ω, ∅"
             >
               <div className="flex flex-wrap gap-1.5 mb-2">

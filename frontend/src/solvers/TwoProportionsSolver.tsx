@@ -43,7 +43,7 @@ export function TwoProportionsSolver({ precision }: { precision: PrecisionMode }
   return (
     <div className="grid gap-6 lg:grid-cols-12">
       <div className="lg:col-span-5">
-        <SectionCard title="Two Proportions Pooled Z-Test (L12)" subtitle="Checks n₁p̂₁, n₁(1−p̂₁), n₂p̂₂, n₂(1−p̂₂) ≥ 5 automatically">
+        <SectionCard title="Two Proportions Pooled Z-Test" subtitle="Checks n₁p̂₁, n₁(1−p̂₁), n₂p̂₂, n₂(1−p̂₂) ≥ 5 automatically">
           <div className="flex gap-2 mb-3 text-xs">
             <button type="button" onClick={() => setInputMode('counts')} className={`rounded border px-2.5 py-1 font-medium ${inputMode === 'counts' ? 'border-indigo-600 bg-indigo-50 text-indigo-700' : 'border-slate-200'}`}>
               Success Counts (x, n)

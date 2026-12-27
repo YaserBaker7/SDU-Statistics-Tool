@@ -59,11 +59,11 @@ export function AnovaSolver({ precision }: { precision: PrecisionMode }) {
     <div className="grid gap-6 lg:grid-cols-12">
       <div className="lg:col-span-5 space-y-4">
         <SectionCard
-          title="One-Way ANOVA & Bonferroni Post-Hoc (L8)"
+          title="One-Way ANOVA & Bonferroni Post-Hoc"
           subtitle="Runs ANOVA + all m = k(k−1)/2 pairwise Welch t-tests automatically"
           right={
             <button type="button" onClick={loadExample} className="rounded-lg border border-indigo-200 bg-indigo-50 px-2.5 py-1 text-xs font-semibold text-indigo-700">
-              Load L8 Example
+              Load Example
             </button>
           }
         >

@@ -48,11 +48,11 @@ export function SimpleRegressionSolver({ precision }: { precision: PrecisionMode
     <div className="grid gap-6 lg:grid-cols-12">
       <div className="lg:col-span-5 space-y-4">
         <SectionCard
-          title="Simple Linear Regression & Correlation (L9)"
+          title="Simple Linear Regression & Correlation"
           subtitle="Fixes Excel's missing sign on Multiple R + adds Extrapolation & CI/PI"
           right={
             <button type="button" onClick={loadExample} className="rounded-lg border border-indigo-200 bg-indigo-50 px-2.5 py-1 text-xs font-semibold text-indigo-700">
-              Load L9 Example
+              Load Example
             </button>
           }
         >
